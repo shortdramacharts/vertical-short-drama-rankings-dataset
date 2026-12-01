@@ -5,7 +5,7 @@ Open, reproducible snapshots of global vertical short drama (microdrama) ranking
 - **Live Charts**: https://shortdramacharts.com/rankings/
 - **12-Language Viewing Guides**: https://shortdramacharts.com/best-short-dramas/
 - **Scoring & Data Methodology**: https://shortdramacharts.com/methodology/
-- **Latest Snapshot (UTC)**: `2026-11-25`
+- **Latest Snapshot (UTC)**: `2026-11-30`
 - **Coverage**: **613 verified localized editions** across **222 distinct works** and **12 languages** (`en, pt, fr, ja, es, ar, de, th, zh-Hant, id, ko, ru`)
 - **Update Cadence**: Weekly snapshots pushed every Monday UTC (with dated archive CSVs)
 
@@ -16,7 +16,7 @@ Open, reproducible snapshots of global vertical short drama (microdrama) ranking
 | File | Description |
 |---|---|
 | `data/rankings-latest.csv` / `.json` | Latest snapshot of all 613 localized vertical drama editions with 24-hour and 7-day rank positions, heat index (0–100), platform, genres, episode counts, and canonical detail URLs. |
-| `data/rankings-2026-11-25.csv` | Immutable dated archive snapshot for reproducibility and historical comparison. |
+| `data/rankings-2026-11-30.csv` | Immutable dated archive snapshot for reproducibility and historical comparison. |
 | `data/multilingual-title-map.csv` / `.json` | Cross-language title lookup table mapping all 222 distinct vertical dramas across up to 12 languages (`en, es, pt, fr, de, ja, ko, ar, id, th, zh-Hant, ru`). |
 
 ---
@@ -54,6 +54,6 @@ Open, reproducible snapshots of global vertical short drama (microdrama) ranking
 
 Licensed under **CC BY 4.0**. If you use this dataset in an article, video, newsletter, or research note, please attribute:
 
-> Short Drama Charts (2026-11-25). *Global Vertical Short Drama Rankings & 12-Language Title Dataset*. https://shortdramacharts.com/
+> Short Drama Charts (2026-11-30). *Global Vertical Short Drama Rankings & 12-Language Title Dataset*. https://shortdramacharts.com/
 
 Contact & corrections: `contact@shortdramacharts.com`
